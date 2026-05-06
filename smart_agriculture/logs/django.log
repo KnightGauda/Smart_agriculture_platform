@@ -1,0 +1,53 @@
+INFO 2026-05-06 00:25:40,590 autoreload Watching for file changes with StatReloader
+INFO 2026-05-06 00:25:52,365 basehttp "GET / HTTP/1.1" 200 32999
+INFO 2026-05-06 00:26:16,774 basehttp "POST /api/chatbot/ HTTP/1.1" 200 472
+INFO 2026-05-06 00:26:30,508 basehttp "POST /api/chatbot/ HTTP/1.1" 200 205
+INFO 2026-05-06 00:26:54,853 basehttp "POST /api/chatbot/ HTTP/1.1" 200 405
+INFO 2026-05-06 00:27:07,948 basehttp "POST /api/chatbot/ HTTP/1.1" 200 373
+INFO 2026-05-06 00:27:47,904 basehttp "POST /api/chatbot/ HTTP/1.1" 200 205
+INFO 2026-05-06 00:28:00,339 basehttp "POST /api/chatbot/ HTTP/1.1" 200 543
+INFO 2026-05-06 00:28:12,481 basehttp "POST /api/chatbot/ HTTP/1.1" 200 354
+INFO 2026-05-06 00:28:17,689 basehttp "GET /api/weather-forecast/ HTTP/1.1" 302 0
+INFO 2026-05-06 00:28:17,715 basehttp "GET /accounts/login/?next=/api/weather-forecast/ HTTP/1.1" 200 26168
+INFO 2026-05-06 00:28:32,558 basehttp "POST /accounts/login/?next=/api/weather-forecast/ HTTP/1.1" 302 0
+WARNING 2026-05-06 00:28:32,604 log Not Found: /admin/dashboard/
+WARNING 2026-05-06 00:28:32,605 basehttp "GET /admin/dashboard/ HTTP/1.1" 404 9186
+INFO 2026-05-06 00:28:47,797 basehttp "GET /accounts/register/ HTTP/1.1" 200 29370
+INFO 2026-05-06 10:46:14,351 autoreload Watching for file changes with StatReloader
+INFO 2026-05-06 10:46:38,811 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 10:46:41,921 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 10:46:51,430 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 10:47:56,198 autoreload Watching for file changes with StatReloader
+INFO 2026-05-06 10:48:12,441 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 10:49:38,331 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 10:50:38,202 autoreload Watching for file changes with StatReloader
+INFO 2026-05-06 10:50:52,496 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 10:51:31,335 basehttp "POST /api/chatbot/ HTTP/1.1" 200 205
+INFO 2026-05-06 10:51:37,579 basehttp "POST /api/chatbot/ HTTP/1.1" 200 439
+INFO 2026-05-06 10:51:47,437 basehttp "POST /api/chatbot/ HTTP/1.1" 200 439
+INFO 2026-05-06 10:52:10,521 basehttp "POST /api/chatbot/ HTTP/1.1" 200 537
+INFO 2026-05-06 10:53:05,891 basehttp "POST /api/chatbot/ HTTP/1.1" 200 439
+INFO 2026-05-06 10:58:49,416 basehttp "GET /api/disease-detection/ HTTP/1.1" 200 30283
+INFO 2026-05-06 11:01:06,367 basehttp "POST /api/disease-detection/ HTTP/1.1" 200 32537
+INFO 2026-05-06 11:01:06,462 basehttp "GET /media/disease_uploads/Om_Disease.png HTTP/1.1" 200 184991
+INFO 2026-05-06 11:02:22,361 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 11:03:19,272 basehttp "GET /accounts/register/?role=buyer HTTP/1.1" 200 29085
+INFO 2026-05-06 11:03:55,974 basehttp "POST /accounts/register/?role=buyer HTTP/1.1" 200 29603
+INFO 2026-05-06 11:04:21,310 basehttp "POST /accounts/register/?role=buyer HTTP/1.1" 302 0
+INFO 2026-05-06 11:04:21,344 basehttp "GET /accounts/login/ HTTP/1.1" 200 27774
+INFO 2026-05-06 11:04:40,659 basehttp "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2026-05-06 11:04:40,722 basehttp "GET /buyer/dashboard/ HTTP/1.1" 200 30626
+INFO 2026-05-06 11:05:02,216 basehttp "GET /buyer/browse/ HTTP/1.1" 200 25740
+INFO 2026-05-06 11:05:24,324 basehttp "GET /buyer/browse/?search=Pranav&location=&min_price=&max_price=&organic=true HTTP/1.1" 200 25753
+INFO 2026-05-06 11:05:36,124 basehttp "GET /buyer/browse/?search=Cotton&location=&min_price=&max_price=&organic=true HTTP/1.1" 200 25753
+INFO 2026-05-06 11:05:51,733 basehttp "GET /buyer/browse/?search=Cotton&location=Pune&min_price=1000&max_price=10000&organic=true HTTP/1.1" 200 25766
+INFO 2026-05-06 11:05:58,661 basehttp "POST /api/chatbot/ HTTP/1.1" 200 405
+INFO 2026-05-06 11:06:07,017 basehttp "POST /api/chatbot/ HTTP/1.1" 200 373
+INFO 2026-05-06 11:06:09,559 basehttp "GET /api/price-prediction/ HTTP/1.1" 200 27677
+INFO 2026-05-06 11:06:33,959 basehttp "POST /api/price-prediction/ HTTP/1.1" 200 32282
+INFO 2026-05-06 11:37:25,871 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 11:37:27,357 basehttp "GET /about/ HTTP/1.1" 200 35949
+INFO 2026-05-06 11:37:44,966 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 12:06:20,425 autoreload Watching for file changes with StatReloader
+INFO 2026-05-06 12:06:32,558 basehttp "GET / HTTP/1.1" 200 34308
+INFO 2026-05-06 12:06:38,970 basehttp "GET /about/ HTTP/1.1" 200 35949
