@@ -174,7 +174,9 @@ class DiseaseDetectionModel:
         self.model = None
         self.class_names = list(DISEASE_DATABASE.keys())
         self.img_size = (224, 224)
-        self._load_model()
+        # NOTE: _load_model() is NOT called here — it is called lazily
+        # on the first prediction request so TensorFlow does not load
+        # at server startup (important for Render free tier memory limits).
     
     def _load_model(self):
         """Load the pre-trained model"""
@@ -294,18 +296,27 @@ class DiseaseDetectionModel:
         }
 
 
-# Singleton instance
-disease_model = DiseaseDetectionModel()
+# ─────────────────────────────────────────────────────────────
+# Lazy singleton — TensorFlow loads only on first API call
+# ─────────────────────────────────────────────────────────────
+
+_disease_model = None  # Not loaded until first request
 
 
 def detect_disease(image_path):
     """
-    Convenience function to detect disease from image
-    
+    Convenience function to detect disease from image.
+    Lazily initialises the model on the first call so TensorFlow
+    is not imported at server startup.
+
     Args:
         image_path: Path to the image file
-        
+
     Returns:
         Dictionary with detection results
     """
-    return disease_model.predict(image_path)
+    global _disease_model
+    if _disease_model is None:
+        _disease_model = DiseaseDetectionModel()
+        _disease_model._load_model()  # load TF only now
+    return _disease_model.predict(image_path)
