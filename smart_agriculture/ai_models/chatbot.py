@@ -24,7 +24,7 @@ def _call_gemini(message: str, history: list, user_context: dict) -> str | None:
         import google.generativeai as genai  # type: ignore
         genai.configure(api_key=api_key)
 
-        system_prompt = f"""You are AgriBot, an expert AI assistant for the SmartAgri AI platform – 
+        system_prompt = f"""You are AgriBot, an expert AI assistant for the SmartCropX platform – 
 a smart agriculture decision platform for Indian farmers and buyers.
 
 User context:
@@ -152,7 +152,7 @@ AGRICULTURE_KB = {
     "buyer": {
         "patterns": [r"\b(buy|purchase|order|browse\s*crops|marketplace|supplier|farm\s*fresh|direct\s*from\s*farmer)\b"],
         "responses": [
-            "🛒 As a buyer on SmartAgri AI, you can:\n\n• Browse fresh crops directly from verified farmers\n• Filter by price, location, and organic certification\n• Place orders and track delivery\n• Save favourite crops to wishlist\n\n👉 [Browse Crops](/buyer/browse/)\n\nYou can also view the price trends before making a purchase decision using our **Price Prediction** tool!",
+            "🛒 As a buyer on SmartCropX, you can:\n\n• Browse fresh crops directly from verified farmers\n• Filter by price, location, and organic certification\n• Place orders and track delivery\n• Save favourite crops to wishlist\n\n👉 [Browse Crops](/buyer/browse/)\n\nYou can also view the price trends before making a purchase decision using our **Price Prediction** tool!",
         ],
     },
 

@@ -55,7 +55,7 @@
                 <div class="flex items-center">
                     <a href="{% url 'home' %}" class="flex items-center space-x-2">
                         <i class="fas fa-leaf text-2xl"></i>
-                        <span class="font-bold text-xl">SmartAgri AI</span>
+                        <span class="font-bold text-xl">SmartCropX</span>
                     </a>
                 </div>
                 
@@ -135,44 +135,113 @@
     </main>
     
     <!-- Footer -->
-    <footer class="bg-gray-800 text-white mt-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-                <div>
-                    <h3 class="text-lg font-semibold mb-4">SmartAgri AI</h3>
-                    <p class="text-gray-400 text-sm">
-                        Empowering farmers with AI-driven insights for better crop management and higher yields.
-                    </p>
-                </div>
-                <div>
-                    <h4 class="font-medium mb-4">Quick Links</h4>
-                    <ul class="space-y-2 text-sm text-gray-400">
-                        <li><a href="{% url 'home' %}" class="hover:text-white">Home</a></li>
-                        <li><a href="{% url 'about' %}" class="hover:text-white">About</a></li>
-                        <li><a href="{% url 'register' %}" class="hover:text-white">Register</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-medium mb-4">AI Services</h4>
-                    <ul class="space-y-2 text-sm text-gray-400">
-                        <li><a href="{% url 'ai_models:disease_detection' %}" class="hover:text-white">Disease Detection</a></li>
-                        <li><a href="{% url 'ai_models:price_prediction' %}" class="hover:text-white">Price Prediction</a></li>
-                        <li><a href="{% url 'ai_models:soil_recommendation' %}" class="hover:text-white">Soil Analysis</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-medium mb-4">Contact</h4>
-                    <ul class="space-y-2 text-sm text-gray-400">
-                        <li><i class="fas fa-envelope mr-2"></i>support@smartagri.ai</li>
-                        <li><i class="fas fa-phone mr-2"></i>+91 1234567890</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm">
-                <p>&copy; 2024 SmartAgri AI. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+<footer class="bg-gray-900 text-white mt-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+
+          <!-- Brand -->
+          <div>
+              <h3 class="text-2xl font-bold text-green-400 mb-4">
+                  SmartCropX
+              </h3>
+
+              <p class="text-gray-400 text-sm leading-relaxed">
+                  SmartCropX is an AI-powered smart agriculture platform focused on helping farmers with crop monitoring, disease detection, soil analysis, and data-driven farming solutions.
+              </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+              <h4 class="font-semibold text-lg mb-4">
+                  Quick Links
+              </h4>
+
+              <ul class="space-y-3 text-sm text-gray-400">
+                  <li>
+                      <a href="{% url 'home' %}" class="hover:text-green-400 transition">
+                          Home
+                      </a>
+                  </li>
+
+                  <li>
+                      <a href="{% url 'about' %}" class="hover:text-green-400 transition">
+                          About Us
+                      </a>
+                  </li>
+
+                  <li>
+                      <a href="{% url 'register' %}" class="hover:text-green-400 transition">
+                          Register
+                      </a>
+                  </li>
+              </ul>
+          </div>
+
+          <!-- Services -->
+          <div>
+              <h4 class="font-semibold text-lg mb-4">
+                  AI Services
+              </h4>
+
+              <ul class="space-y-3 text-sm text-gray-400">
+                  <li>
+                      <a href="{% url 'ai_models:disease_detection' %}" class="hover:text-green-400 transition">
+                          Disease Detection
+                      </a>
+                  </li>
+
+                  <li>
+                      <a href="{% url 'ai_models:price_prediction' %}" class="hover:text-green-400 transition">
+                          Crop Price Prediction
+                      </a>
+                  </li>
+
+                  <li>
+                      <a href="{% url 'ai_models:soil_recommendation' %}" class="hover:text-green-400 transition">
+                          Soil Recommendation
+                      </a>
+                  </li>
+              </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+              <h4 class="font-semibold text-lg mb-4">
+                  Contact Us
+              </h4>
+
+              <ul class="space-y-3 text-sm text-gray-400">
+
+                  <li class="flex items-start">
+                      <i class="fas fa-envelope mt-1 mr-3 text-green-400"></i>
+                      <div>
+                          <p>ganesh.16972@sakec.ac.in</p>
+                          <p>sahil.16973@sakec.ac.in</p>
+                          <p>aryan.17397@sakec.ac.in</p>
+                          <p>siddhesh.deshmukh17564@sakec.ac.in</p>
+                      </div>
+                  </li>
+
+                  <li class="flex items-center">
+                      <i class="fas fa-map-marker-alt mr-3 text-green-400"></i>
+                      Mumbai, Maharashtra
+                  </li>
+
+              </ul>
+          </div>
+
+      </div>
+
+      <!-- Bottom -->
+      <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-500 text-sm">
+          <p>
+              &copy; 2026 SmartCropX. All Rights Reserved.
+          </p>
+      </div>
+
+  </div>
+</footer>
     
     <script>
         // Mobile menu toggle

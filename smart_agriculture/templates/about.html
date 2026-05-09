@@ -1,12 +1,12 @@
 {% extends 'base.html' %}
 
-{% block title %}About - SmartAgri AI{% endblock %}
+{% block title %}About - SmartCropX{% endblock %}
 
 {% block content %}
 <!-- Hero Section -->
 <section class="gradient-bg text-white py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h1 class="text-4xl md:text-5xl font-bold mb-6">About SmartAgri AI</h1>
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">About SmartCropX</h1>
         <p class="text-xl text-green-100 max-w-3xl mx-auto">
             Empowering farmers with cutting-edge artificial intelligence to revolutionize agriculture and improve livelihoods.
         </p>
@@ -20,7 +20,7 @@
             <div>
                 <h2 class="text-3xl font-bold text-gray-800 mb-6">Our Mission</h2>
                 <p class="text-gray-600 mb-4">
-                    At SmartAgri AI, we believe that technology should be accessible to every farmer. Our mission is to democratize 
+                    At SmartCropX, we believe that technology should be accessible to every farmer. Our mission is to democratize 
                     artificial intelligence and make it work for the people who feed the world.
                 </p>
                 <p class="text-gray-600 mb-4">
@@ -131,42 +131,98 @@
 </section>
 
 <!-- Team Section -->
-<section class="py-20">
+<section class="py-20 bg-gray-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Heading -->
         <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Team</h2>
-            <p class="text-gray-600 max-w-2xl mx-auto">
-                A diverse team of experts passionate about agriculture and technology.
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+                Meet Our Team
+            </h2>
+            <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                A passionate team working together to build scalable and innovative agricultural technology solutions.
             </p>
         </div>
-        
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="bg-white rounded-2xl shadow-lg p-6 text-center">
-                <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <i class="fas fa-user text-4xl text-gray-400"></i>
-                </div>
-                <h3 class="text-lg font-semibold text-gray-800">Dr. Rajesh Kumar</h3>
-                <p class="text-green-600 mb-2">Chief Agricultural Scientist</p>
-                <p class="text-gray-500 text-sm">20+ years in agricultural research and crop science.</p>
-            </div>
+
+        <!-- Team Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             
-            <div class="bg-white rounded-2xl shadow-lg p-6 text-center">
-                <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <i class="fas fa-user text-4xl text-gray-400"></i>
+            <!-- Ganesh -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-6 text-center">
+                <div class="w-24 h-24 bg-green-100 rounded-full mx-auto mb-5 flex items-center justify-center">
+                    <i class="fas fa-user-tie text-4xl text-green-600"></i>
                 </div>
-                <h3 class="text-lg font-semibold text-gray-800">Priya Sharma</h3>
-                <p class="text-green-600 mb-2">Head of AI/ML</p>
-                <p class="text-gray-500 text-sm">Expert in computer vision and deep learning.</p>
+
+                <h3 class="text-xl font-bold text-gray-800">
+                    Ganesh Gauda
+                </h3>
+
+                <p class="text-green-600 font-semibold mb-2">
+                    Team Lead & Architecture
+                </p>
+
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Leading the project architecture using Django and ensuring scalable backend design and system integration.
+                </p>
             </div>
-            
-            <div class="bg-white rounded-2xl shadow-lg p-6 text-center">
-                <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <i class="fas fa-user text-4xl text-gray-400"></i>
+
+            <!-- Sahil -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-6 text-center">
+                <div class="w-24 h-24 bg-blue-100 rounded-full mx-auto mb-5 flex items-center justify-center">
+                    <i class="fas fa-code text-4xl text-blue-600"></i>
                 </div>
-                <h3 class="text-lg font-semibold text-gray-800">Amit Patel</h3>
-                <p class="text-green-600 mb-2">Product Manager</p>
-                <p class="text-gray-500 text-sm">Building products that solve real farmer problems.</p>
+
+                <h3 class="text-xl font-bold text-gray-800">
+                    Sahil Hingu
+                </h3>
+
+                <p class="text-green-600 font-semibold mb-2">
+                    Backend Developer
+                </p>
+
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Working on backend APIs, database integration, and server-side application development.
+                </p>
             </div>
+
+            <!-- Aryan -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-6 text-center">
+                <div class="w-24 h-24 bg-purple-100 rounded-full mx-auto mb-5 flex items-center justify-center">
+                    <i class="fas fa-database text-4xl text-purple-600"></i>
+                </div>
+
+                <h3 class="text-xl font-bold text-gray-800">
+                    Aryan Gupta
+                </h3>
+
+                <p class="text-green-600 font-semibold mb-2">
+                    Backend Developer
+                </p>
+
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Focused on backend logic, API optimization, and maintaining efficient data flow across the system.
+                </p>
+            </div>
+
+            <!-- Siddhesh -->
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-6 text-center">
+                <div class="w-24 h-24 bg-orange-100 rounded-full mx-auto mb-5 flex items-center justify-center">
+                    <i class="fas fa-laptop-code text-4xl text-orange-600"></i>
+                </div>
+
+                <h3 class="text-xl font-bold text-gray-800">
+                    Siddhesh Deshmukh
+                </h3>
+
+                <p class="text-green-600 font-semibold mb-2">
+                    Frontend Developer
+                </p>
+
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Designing responsive and user-friendly interfaces to create a seamless user experience.
+                </p>
+            </div>
+
         </div>
     </div>
 </section>
